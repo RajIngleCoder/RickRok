@@ -1,0 +1,49 @@
+Running Questions Separately — Step by Step
+The only file you need to change is App.jsx
+All you do is import that one question and return it directly.
+
+Example: To run Q15 (Aadhar Form) alone
+Open src/App.jsx and replace the entire content with:
+
+jsx
+import Q15_AadharForm from './questions/Q15_AadharForm';
+function App() {
+  return <Q15_AadharForm />;
+}
+export default App;
+Save → browser auto-refreshes → only Q15 shows. ✅
+
+
+Example: To run QB1 (Travel Form) alone
+jsx
+import QB1_TravelForm from './questions/QB1_TravelForm';
+function App() {
+  return <QB1_TravelForm />;
+}
+export default App;
+
+The Pattern (works for ANY question)
+
+
+Step 1 → Open src/App.jsx
+Step 2 → Delete everything inside it
+Step 3 → Type:
+            import [ComponentName] from './questions/[FileName]';
+            function App() { return <[ComponentName] />; }
+            export default App;
+Step 4 → Save the file (Ctrl+S)
+Step 5 → Browser updates automatically
+Quick Reference Table
+Question	Import line to paste in App.jsx
+Q1	import Q1_HelloWorld from './questions/Q1_HelloWorld'
+Q9	import Q9_Counter from './questions/Q9_Counter'
+Q15	import Q15_AadharForm from './questions/Q15_AadharForm'
+Q16	import Q16_AadharValidation from './questions/Q16_AadharValidation'
+Q17	import Q17_Lifecycle from './questions/Q17_Lifecycle'
+QB1	import QB1_TravelForm from './questions/QB1_TravelForm'
+QB2	import QB2_Events from './questions/QB2_Events'
+TIP
+
+After the exam question is done, just paste the full original App.jsx back (the sidebar version) to get all questions back in one click.
+
+The dev server (npm run dev) should already be running — you never need to restart it, just save the file!
